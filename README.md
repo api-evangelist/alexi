@@ -72,6 +72,10 @@ Alexi is a Toronto, Ontario, Canada based legal artificial intelligence company 
 
 Everything profiled for Alexi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alexi/](https://apis.io/providers/alexi/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Alexi API](https://apis.io/apis/alexi/alexi-api/) — Alexi does not publish a public developer API; the platform is a private SaaS service with no publicly documented endpoints.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
