@@ -90,12 +90,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.alexi.com)
 - [Blog](https://www.alexi.com/alexi-blog)
 - [Security](https://www.alexi.com/security)
+- [Compliance](https://www.alexi.com/security)
 - [Terms of service](https://www.alexi.com/terms-of-service)
 - [Privacy policy](https://www.alexi.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 13.1** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 13.1** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -129,6 +130,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
